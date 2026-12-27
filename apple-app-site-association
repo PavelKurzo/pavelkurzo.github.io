@@ -1,0 +1,16 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": ["MA7VNTX5SB.pavel.kurzo.SpendNote"],
+        "components": [
+          {
+            "/": "/spendnote-legal/join.html",
+            "?": { "code": "?*" },
+            "comment": "Space invite links open SpendNote and join the space"
+          }
+        ]
+      }
+    ]
+  }
+}
